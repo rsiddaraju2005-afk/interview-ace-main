@@ -1,0 +1,7 @@
+project_id = "lxyxdernqljjjiasswou"
+
+[functions.ai-interview]
+verify_jwt = false
+
+[functions.analyze-interview]
+verify_jwt = false
